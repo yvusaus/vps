@@ -8,23 +8,21 @@ echo "net.core.default_qdisc=fq" > /etc/sysctl.d/99-bbr.conf && \
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.d/99-bbr.conf && \
 sysctl --system
 ```
-安装Snell-v6
+Sing-box-yg精装桶
 ```
-snpt="" bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/argosbx/main/argosbx.sh)
+bash <(wget -qO- https://raw.githubusercontent.com/yonggekkk/sing-box-yg/main/sb.sh)
 ```
-SSH一键脚本命令生成器网页使用：https://yonggekkk.github.io/argosbx/
-
 重启
 ```
 reboot
 ```
-显示
+s5一键脚本
 ```
-agsbx list
+bash <(curl -fsSL https://raw.githubusercontent.com/Xjajwjjsjs/socks5-setup/main/install.sh)
 ```
-卸载
+查看
 ```
-agsbx del
+socks5 info
 ```
 realm转发面板
 ```
