@@ -8,13 +8,23 @@ echo "net.core.default_qdisc=fq" > /etc/sysctl.d/99-bbr.conf && \
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.d/99-bbr.conf && \
 sysctl --system
 ```
-Sing-box-yg精装桶
+安装AnyTLS
 ```
-bash <(wget -qO- https://raw.githubusercontent.com/yonggekkk/sing-box-yg/main/sb.sh)
+anpt="10010" bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/argosbx/main/argosbx.sh)
 ```
+SSH一键脚本命令生成器网页使用：https://yonggekkk.github.io/argosbx/
+
 重启
 ```
 reboot
+```
+查看
+```
+agsbx list
+```
+卸载
+```
+agsbx del
 ```
 s5一键脚本
 ```
