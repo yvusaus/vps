@@ -10,7 +10,7 @@ sysctl --system
 ```
 安装AnyTLS
 ```
-anpt="10010" bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/argosbx/main/argosbx.sh)
+anpt="" bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/argosbx/main/argosbx.sh)
 ```
 SSH一键脚本命令生成器网页使用：https://yonggekkk.github.io/argosbx/
 
