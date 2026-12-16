@@ -26,14 +26,6 @@ agsbx list
 ```
 agsbx del
 ```
-s5一键脚本
-```
-bash <(curl -fsSL https://raw.githubusercontent.com/Xjajwjjsjs/socks5-setup/main/install.sh)
-```
-查看
-```
-socks5 info
-```
 realm转发面板
 ```
 curl -L https://host.wxgwxha.eu.org/https://github.com/wcwq98/realm/releases/download/v2.1/realm.sh -o realm.sh && chmod +x realm.sh &&  ./realm.sh
